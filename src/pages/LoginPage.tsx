@@ -65,7 +65,6 @@ export default function LoginPage() {
                                 placeholder="name@example.com"
                                 value={email}
                                 onChange={(e) => setEmail(e.target.value)}
-                                required
                                 className="h-10 rounded-xl border-zinc-200 focus-visible:ring-blue-600"
                             />
                         </div>
@@ -83,7 +82,6 @@ export default function LoginPage() {
                                 placeholder="••••••••••"
                                 value={password}
                                 onChange={(e) => setPassword(e.target.value)}
-                                required
                                 className="h-10 rounded-xl border-zinc-200 focus-visible:ring-blue-600"
                             />
                         </div>
